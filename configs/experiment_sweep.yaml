@@ -1,0 +1,24 @@
+# Optional validation-only sweep template. The default pipeline uses base.yaml.
+# Never select parameters using the held-out test partition.
+seed: 42
+split:
+  test_fraction: 0.10
+  validation_fraction: 0.10
+  relevance_threshold: 4.0
+evaluation:
+  ks: [5, 10, 20]
+  bootstrap_samples: 2000
+model:
+  mf:
+    factors: [16, 32, 50]
+    regularization: [0.02, 0.05, 0.10]
+    learning_rate: 0.01
+    epochs: 80
+  knn:
+    neighbors: [10, 30, 50]
+    shrinkage: [10, 50]
+  ease:
+    lambdas: [10, 100, 500, 1000]
+  hybrid:
+    content_weights: [0.10, 0.20, 0.30]
+    ease_weights: [0.20, 0.40, 0.60]

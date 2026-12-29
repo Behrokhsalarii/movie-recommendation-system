@@ -1,0 +1,30 @@
+[
+  {
+    "name": "temporal_per_user",
+    "train_rows": 80024,
+    "validation_rows": 9988,
+    "test_rows": 9988,
+    "train_users": 943,
+    "validation_users": 943,
+    "test_users": 943,
+    "train_mean_rating": 3.580801,
+    "test_mean_rating": 3.30847,
+    "test_items_unseen_in_train_percent": 3.26,
+    "top4_train_items_in_test_top4": 0,
+    "final_fit_rows": 90012
+  },
+  {
+    "name": "random_per_user_sensitivity",
+    "train_rows": 80024,
+    "validation_rows": 9988,
+    "test_rows": 9988,
+    "train_users": 943,
+    "validation_users": 943,
+    "test_users": 943,
+    "train_mean_rating": 3.533977,
+    "test_mean_rating": 3.511213,
+    "test_items_unseen_in_train_percent": 1.6,
+    "top4_train_items_in_test_top4": 1,
+    "final_fit_rows": 90012
+  }
+]

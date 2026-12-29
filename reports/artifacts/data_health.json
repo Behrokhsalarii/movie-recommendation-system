@@ -1,0 +1,28 @@
+{
+  "dataset": "MovieLens-100k",
+  "n_ratings": 100000,
+  "n_users": 943,
+  "n_items": 1682,
+  "sparsity_percent": 93.6953,
+  "duplicate_user_item_pairs": 0,
+  "null_cells": 0,
+  "rating_min": 1.0,
+  "rating_max": 5.0,
+  "rating_distribution": {
+    "1": 6110,
+    "2": 11370,
+    "3": 27145,
+    "4": 34174,
+    "5": 21201
+  },
+  "timestamp_min_utc": "1997-09-20T03:05:10+00:00",
+  "timestamp_max_utc": "1998-04-22T23:10:38+00:00",
+  "user_ratings_min": 20,
+  "user_ratings_median": 65.0,
+  "user_ratings_max": 737,
+  "users_below_20_ratings_percent": 0.0,
+  "users_with_100_plus_ratings_percent": 38.6,
+  "items_below_5_ratings_percent": 19.8,
+  "top_10_percent_items_rating_share_percent": 42.87,
+  "ids_contiguous": true
+}

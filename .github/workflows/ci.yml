@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.lock
+          pip install --no-deps -e .
+      - name: Lint
+        run: ruff check src tests app data
+      - name: Type check
+        run: mypy src/recsys
+      - name: Tests and core coverage
+        run: pytest --cov=recsys.data --cov=recsys.models --cov=recsys.evaluation --cov=recsys.features --cov-report=term-missing --cov-fail-under=85
+      - name: API smoke test
+        run: python -c "from fastapi.testclient import TestClient; from recsys.api import app; assert TestClient(app).get('/health').status_code == 200"

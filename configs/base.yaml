@@ -1,0 +1,52 @@
+seed: 42
+
+data:
+  name: MovieLens-100k
+  url: https://files.grouplens.org/datasets/movielens/ml-100k.zip
+  sha256: 50d2a982c66986937beb9ffb3aa76efe955bf3d5c6b761f4e3a7cd717c6a3229
+  raw_dir: data/raw
+  download_dir: data/downloads
+
+split:
+  test_fraction: 0.10
+  validation_fraction: 0.10
+  min_train: 5
+  min_holdout: 2
+  relevance_threshold: 4.0
+
+evaluation:
+  ks: [5, 10, 20]
+  bootstrap_samples: 2000
+  bootstrap_seed: 42
+  min_group_size: 30
+  cold_start_users: 200
+
+model:
+  mf:
+    factors: [16, 32, 50]
+    regularization: [0.02, 0.05, 0.10]
+    learning_rate: 0.01
+    epochs: 80
+  knn:
+    neighbors: [10, 30, 50]
+    shrinkage: [10, 50]
+  ease:
+    lambdas: [10, 100, 500, 1000]
+  popularity:
+    prior_strength: [10, 25, 50]
+  bias_only:
+    regularization: [0.02, 0.05, 0.10]
+  hybrid:
+    content_weights: [0.10, 0.20, 0.30]
+    ease_weights: [0.20, 0.40, 0.60]
+
+paths:
+  artifacts: reports/artifacts
+  tables: reports/artifacts/tables
+  figures: reports/artifacts/figures
+  models: reports/artifacts/models
+
+api:
+  default_k: 10
+  max_k: 50
+  title: "Context-aware Movie Recommender"

@@ -1,0 +1,11 @@
+claim,evidence,status
+Real data and checksum,data/README.md; reports/artifacts/data_health.json; data/download.py,verified
+No test hyperparameter tuning,src/recsys/tuning.py; reports/artifacts/tables/validation_trials.csv,implemented
+Final train+validation refit,src/recsys/data/split.py; reports/artifacts/metrics.json; tests/test_data.py,tested and executed
+Code and data licenses,LICENSE; data/LICENSE.md; data/README.md,documented
+Common model contract,src/recsys/models/base.py; tests/test_models.py,tested
+All eligible users,src/recsys/evaluation/harness.py; reports/artifacts/tables/per_user_metrics.csv,executed
+Uncertainty and significance,src/recsys/evaluation/stats.py; reports/artifacts/tables/statistical_tests.csv,executed
+Cold-start refitting,src/recsys/cold_start.py; reports/artifacts/tables/cold_start.csv,executed
+Serving and explanation,src/recsys/api.py; app/streamlit_app.py; src/recsys/service.py,implemented
+Quality gates,reports/artifacts/quality.json; .github/workflows/ci.yml,local checks passed; remote CI pending publication

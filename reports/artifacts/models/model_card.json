@@ -1,0 +1,23 @@
+{
+  "production_model": "ease",
+  "training_rows": 90012,
+  "source_train_rows": 80024,
+  "validation_rows_included_in_final_refit": 9988,
+  "test_rows_excluded_from_bundle": 9988,
+  "zip_codes_included": false,
+  "data_license": "MovieLens-100k: non-commercial research/use with attribution; see data/README.md",
+  "models": [
+    "bias_mf",
+    "bias_only",
+    "content",
+    "ease",
+    "global_mean",
+    "hybrid",
+    "item_knn",
+    "item_mean",
+    "popularity",
+    "random",
+    "user_knn",
+    "user_mean"
+  ]
+}

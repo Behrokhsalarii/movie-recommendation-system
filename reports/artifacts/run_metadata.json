@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-12-29T14:17:31.333057+00:00",
+  "python": "3.13.18",
+  "platform": "Linux-6.1.190+-x86_64-with-glibc2.41",
+  "seed": 42,
+  "package_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "data_sha256": "50d2a982c66986937beb9ffb3aa76efe955bf3d5c6b761f4e3a7cd717c6a3229",
+  "production_model_by_validation": "ease",
+  "source_train_rows": 80024,
+  "validation_rows_included_in_final_refit": 9988,
+  "final_train_rows": 90012,
+  "n_models": 12,
+  "n_test_users": 943,
+  "n_test_ratings": 9988
+}
